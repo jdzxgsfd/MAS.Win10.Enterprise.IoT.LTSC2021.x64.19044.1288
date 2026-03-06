@@ -1,0 +1,1 @@
+# MAS.Win10.Enterprise.IoT.LTSC2021.x64.19044.1288
